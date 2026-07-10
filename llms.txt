@@ -1,0 +1,24 @@
+# Gram Pacific Inc.
+
+> Gram Pacific Inc. is a managed remote staffing company. Small and medium businesses in the United States, Canada, Australia, and the United Arab Emirates hire dedicated, full-time remote employees across 91 roles, from executive assistants, bookkeepers, and grant writers to software engineers, AI and machine learning engineers, cybersecurity analysts, paralegals, medical billers, and e-commerce store managers.
+
+## Markets and pricing (flat monthly, all-inclusive)
+- United States (/us): standard roles $3,000, technical roles $4,000 (USD)
+- Canada (/ca): standard roles C$4,100, technical roles C$5,500 (CAD)
+- Australia (/au): standard roles A$4,550, technical roles A$6,100 (AUD)
+- United Arab Emirates (/ae): standard roles AED 11,000, technical roles AED 14,700 (AED)
+Technical roles cover software, web, and mobile development, data, AI/ML, cybersecurity, cloud, and DevOps. Team-size and prepayment discounts stack up to 20% in every market.
+
+## What the fee includes
+Salary and statutory benefits, recruitment and vetting, GP Academy training, equipment and connectivity, payroll administration, daily supervision by an Operations Manager, and a 10-business-day replacement guarantee. Every employee works 40 hours per week aligned to the client's time zone. Candidates are never charged a fee.
+
+## Key pages (clean URLs, per country)
+- Services directory (91 roles): /us/services, /ca/services, /au/services, /ae/services
+- Any role page: /{country}/role/{role-slug}, e.g. /us/role/grant-writer, /ae/role/software-developer
+- Pricing and live calculator: /{country}/pricing
+- Blog: /{country}/blog, articles at /{country}/post/{slug}
+- Careers and talent pool: /{country}/careers
+- Contact (WhatsApp, call, email, socials): /{country}/contact
+
+## Highest-paying flagship roles
+Executive Assistant, Grant Writer, Proposal Writer, Technical Writer, Digital Marketing Specialist, UI/UX Designer, Software Developer, Machine Learning Engineer, Cybersecurity Analyst, Cloud Engineer, Data Scientist, Financial Analyst, Recruiter, Project Manager, Product Manager.
